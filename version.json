@@ -1,0 +1,66 @@
+{
+  "name": "MUHURAT SUTRAS – Intelligent Vedic Time Selection",
+  "version": "0.2.0",
+  "builtAt": "2026-12-11T06:15:23.462Z",
+  "engine": {
+    "astronomy-engine": "2.1.19"
+  },
+  "files": {
+    "404.html": {
+      "bytes": 690,
+      "sha256": "8a9b6dc382d4c22df176c3597e6e3610e9198e1201bf4f2df22cfbc742b9b11c"
+    },
+    "README.md": {
+      "bytes": 10710,
+      "sha256": "baea30eec325aab9b1e10fc627d176b310c01a82a12df323130634be5eb2feee"
+    },
+    "THIRD_PARTY_NOTICES.txt": {
+      "bytes": 4264,
+      "sha256": "541f53fcfdf0d400c976813dcd3b8fa81a5fdf594171fc9b59e3918f3afd4dec"
+    },
+    "app.js": {
+      "bytes": 5331737,
+      "sha256": "9d4e57eee94c822bea498990dd590f25803cb5954e6c6eac2ffc189faaf405f7"
+    },
+    "favicon.svg": {
+      "bytes": 510,
+      "sha256": "c527ebe30194455016f4f4608aa8e6124c5169d9a1f938851a9add85c69eb4c1"
+    },
+    "icon-192.png": {
+      "bytes": 10540,
+      "sha256": "713fb731baafaa747ed10db16774e25d31bd6d0c356650016ee362da32fb7013"
+    },
+    "icon-512.png": {
+      "bytes": 28487,
+      "sha256": "d0ad464876e9c87546f38601ba63d3c5c645c387a985969b36e3f80c71f42b94"
+    },
+    "icon-maskable-512.png": {
+      "bytes": 21727,
+      "sha256": "0ad84dc888466a4b05a4d1cd800129cf8150d38357e390650e4754455a99266a"
+    },
+    "index.html": {
+      "bytes": 896,
+      "sha256": "bdff28cb6b9244afb4174fd1cc6ecf1375a289c9b498a02ccef2a78d446e3451"
+    },
+    "manifest.webmanifest": {
+      "bytes": 827,
+      "sha256": "eeaa20597f5d4e53647e868ca5a482ec29ab37d66eea6ec94205c0bbff41080b"
+    },
+    "places.json": {
+      "bytes": 2704026,
+      "sha256": "7d71473ff39078ade2ffe016f34b15b658f5a514edeba9b032261ed5ff9cd5ef"
+    },
+    "robots.txt": {
+      "bytes": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    "styles.css": {
+      "bytes": 38333,
+      "sha256": "815789ac4a1c1bba6ca72e281f7bfa5c036323ae04efedc0f3bb25e503e9743a"
+    },
+    "sw.js": {
+      "bytes": 1661,
+      "sha256": "d4e1f1a56cc2f17a7bdcabec50ce8b35c3a8008370f8bf37488782eba462133e"
+    }
+  }
+}
